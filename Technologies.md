@@ -1,0 +1,1 @@
+This web application is built using Vanilla JavaScript, HTML and CSS.
