@@ -6,4 +6,5 @@ Welcome to the Immerse wiki!
  
 + [Background and Overview](background-and-overview)
 + [Functionality and MVPs](functionality-and-mvps)
++ [Technologies](technologies)
 + [WireFrame](wireframe)
